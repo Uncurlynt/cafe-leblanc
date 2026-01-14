@@ -8,7 +8,7 @@
 Клонирование репозитория:
 
 ```sh
-git clone https://github.com/Uncurlynt/project-manager.git
+git clone https://github.com/Uncurlynt/cafe-leblanc.git
 ```
 
 Установка зависимостей:
