@@ -1,0 +1,19 @@
+.tada:hover {
+    animation: tadaAnimation 1s;
+}
+
+.home-bg {
+    background:
+            url('@/assets/background/paper-bg.png') center top / cover no-repeat fixed,
+            url('@/assets/background/joker-bg.png') center 100px / 85% no-repeat fixed,
+            url('@/assets/background/eclipses-bg.png') center top / cover no-repeat fixed;
+}
+
+
+.menu-bg {
+    background-image: url('@/assets/background/menu-bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    overflow: hidden
+}
